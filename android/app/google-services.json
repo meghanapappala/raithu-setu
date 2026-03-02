@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "778809462293",
+    "project_id": "raithusetucom",
+    "storage_bucket": "raithusetucom.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:778809462293:android:8d7095f370d8f7807a481c",
+        "android_client_info": {
+          "package_name": "com.example.raitusetu"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDx42kjEpgtiO5Jbcv6wTbZK-GDVq2X5xc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

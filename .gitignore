@@ -1,0 +1,11 @@
+# Node backend
+node_modules/
+raitusetu-backend/node_modules/
+
+# Environment files
+.env
+
+# Flutter / Android
+build/
+.gradle/
+.idea/

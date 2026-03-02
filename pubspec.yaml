@@ -1,0 +1,46 @@
+name: raitusetu
+description: A farmer to buyer app
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  flutter_localizations:
+    sdk: flutter
+
+  # Storage
+  shared_preferences: ^2.2.2
+
+  # Media
+  video_player: ^2.8.2
+
+  # Text to Speech
+  flutter_tts: ^4.2.5
+
+  # HTTP (Flutter → Node.js API)
+  http: ^1.2.0
+
+  # Fingerprint / Biometric
+  local_auth: ^2.2.0
+
+  # Firebase
+  firebase_core: ^2.27.0
+  firebase_auth: ^4.17.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/videos/
